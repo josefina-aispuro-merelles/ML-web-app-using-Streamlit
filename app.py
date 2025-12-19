@@ -1,8 +1,8 @@
 from pickle import load
 import streamlit as st
 
-model = load(open("/workspaces/ML-web-app-using-Streamlit/data/svm_original_model.pkl", "rb"))
-vectorizer = load(open("/workspaces/ML-web-app-using-Streamlit/data/tfidf_vectorizer.pkl", "rb"))
+model = load(open("data/svm_original_model.pkl", "rb"))
+vectorizer = load(open("data/tfidf_vectorizer.pkl", "rb"))
 class_dict = {0: "No Spam", 1: "Spam"}
 
 st.title("Spam - Model prediction")
